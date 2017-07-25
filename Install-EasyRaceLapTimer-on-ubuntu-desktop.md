@@ -6,7 +6,9 @@ bundle
 sudo gem install rake
 RAILS_ENV=production rake db:create db:migrate db:seed assets:precompile
 sudo cp config_files/000-default.conf /etc/apache2/sites-available/
-a2enmod passenger
-sudo service apache2 restart
 ```
+Edit `file /etc/apache2/sites-available/000-default.conf` change paths, user and ip
+
+`sudo service apache2 restart`
+
 
