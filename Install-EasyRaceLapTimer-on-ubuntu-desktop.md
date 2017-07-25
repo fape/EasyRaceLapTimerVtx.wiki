@@ -1,10 +1,12 @@
 ```
-sudo apt-get install ruby2.3-dev libssl-dev apache2 libapr1-dev redis-server libaprutil1-dev imagemagick libsqlite3-dev bridge-utils wkhtmltopdf hostapd dnsmasq ruby-bundler ruby-bundler mosquitto mosquitto-clients
+sudo apt-get install ruby2.3-dev libssl-dev apache2 apache2-dev libapr1-dev redis-server libaprutil1-dev imagemagick libsqlite3-dev bridge-utils wkhtmltopdf hostapd dnsmasq ruby-bundler ruby-bundler mosquitto mosquitto-clients libcurl4-gnutls-dev passenger libapache2-mod-passenger
 git clone https://github.com/polyvision/EasyRaceLapTimer.git
 cd ~/EasyRaceLapTimer/web/
 bundle
 sudo gem install rake
-sudo gem install passenger --no-rdoc --no-ri
 RAILS_ENV=production rake db:create db:migrate db:seed assets:precompile
+sudo cp config_files/000-default.conf /etc/apache2/sites-available/
+a2enmod passenger
+sudo service apache2 restart
 ```
 
