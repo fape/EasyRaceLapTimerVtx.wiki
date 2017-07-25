@@ -1,5 +1,5 @@
 ```
-sudo apt-get install ruby2.3-dev libssl-dev apache2 libapr1-dev redis-server libaprutil1-dev imagemagick libsqlite3-dev bridge-utils wkhtmltopdf hostapd dnsmasq ruby-bundler ruby-bundler ruby-passenger mosquitto mosquitto-clients`
+sudo apt-get install ruby2.3-dev libssl-dev apache2 libapr1-dev redis-server libaprutil1-dev imagemagick libsqlite3-dev bridge-utils wkhtmltopdf hostapd dnsmasq ruby-bundler ruby-bundler mosquitto mosquitto-clients
 git clone https://github.com/polyvision/EasyRaceLapTimer.git
 cd ~/EasyRaceLapTimer/web/
 bundle
