@@ -19,3 +19,4 @@ Default credentials:
     password: defaultpw
 
 
+Note: for passanger-status see [this](https://www.pistolfly.com/weblog/en/2016/01/passenger-config-and-passenger-status-result-in-an-error-on-centos7.html)
