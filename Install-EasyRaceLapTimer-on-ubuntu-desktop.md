@@ -13,4 +13,8 @@ Edit `file /etc/apache2/sites-available/000-default.conf` change paths, user and
 
 `sudo service apache2 restart`
 
+Default credentials:
+    user: admin@easyracelaptimer.com
+    password: defaultpw
+
 
