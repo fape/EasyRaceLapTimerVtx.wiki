@@ -1,3 +1,5 @@
+[Original setup guide for rpi](https://github.com/polyvision/EasyRaceLapTimer/blob/master/docs/setup_guide.md)
+
 ```bash
 sudo apt-get install ruby2.3-dev libssl-dev apache2 apache2-dev libapr1-dev redis-server libaprutil1-dev imagemagick libsqlite3-dev bridge-utils wkhtmltopdf hostapd dnsmasq ruby-bundler mosquitto mosquitto-clients libcurl4-gnutls-dev passenger libapache2-mod-passenger
 git clone https://github.com/polyvision/EasyRaceLapTimer.git
