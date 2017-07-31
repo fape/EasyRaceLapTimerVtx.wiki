@@ -1,4 +1,3 @@
-# lap_track
 | info ||
 | --- | --- |
 | URL | /api/v1/lap_track |
