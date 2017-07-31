@@ -18,7 +18,7 @@ Table of Contents
 ## response
 | info ||
 | --- | --- |
-| status | <ul><li>200</li><li>403</li><li>409 </li></ul> |
+| http status codes | <ul><li>200</li><li>403</li><li>409 </li></ul> |
 | content | error message |
 
 ### Responses:
