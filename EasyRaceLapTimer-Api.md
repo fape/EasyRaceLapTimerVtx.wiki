@@ -6,7 +6,7 @@ Table of Contents
 | info ||
 | --- | --- |
 | URL | /api/v1/lap_track |
-| Method | GET/POST |
+| Method | POST |
 |Content-Type | application/x-www-form-urlencoded|
 
 ## request
