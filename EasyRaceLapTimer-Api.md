@@ -48,7 +48,7 @@ Table of Contents
 | race_session_id | integer |
 | race_session | `RaceSession` object |
 | race_session.title | string |
-| mode | enum (string), lov: standard, competition |
+| race_session.mode | enum (string), lov: <ul><li>standard</li><li>competition </li></ul> |
 | invalidated | boolean |
 
 ### Sample response
