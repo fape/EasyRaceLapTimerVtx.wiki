@@ -15,8 +15,8 @@ empty
 ### responses
 | field | type |
 | --- | --- |
-| session| [`Session` object](#Session-object) |
-| data| array of [`Data` object](#Data-object) | 
+| session| [`Session` object](#session-object) |
+| data| array of [`Data` object](#data-object) | 
 
 #### Session object
 | field | type |
@@ -29,11 +29,11 @@ empty
 | field | type |
 | --- | --- |
 | position | integer|
-| pilot | [`Pilot` object](#Pilot-object) |
+| pilot | [`Pilot` object](#pilot-object) |
 | lap_count | integer |
 | avg_lap_time | integer |
-| fastest_lap | [`Lap` object](#Lap-object) |
-| last_lap | [`Lap` object](#Lap-object) |
+| fastest_lap | [`Lap` object](#lap-object) |
+| last_lap | [`Lap` object](#lap-object) |
 | latest_tracked| boolean |
 
 #### Pilot object
