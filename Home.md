@@ -3,6 +3,7 @@
 * [[pilot|pilot]]
 * [[satellite|satellite]]
 * [[last_scanned_token|last_scanned_token]]
+* [[monitor|monitor]]
 
 
 # How to
