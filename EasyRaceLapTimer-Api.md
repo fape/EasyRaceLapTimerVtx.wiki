@@ -30,6 +30,11 @@ Table of Contents
 | 409 | one or more tracking params are blank: `{json}` |
 | 403 | NOT TRACKED: request successfull but lap time was less than min lap time: `{min_time}` t: `{lap_time_in_ms}` |
 | 403 | NOT TRACKED: request successfull but lap time reached max lap time max: `{max_time}` t: `lap_time_in_ms}` |
+| 403 | no registered pilot with the transponder token `{transponder_token}` |
+| 403 | request successfull but tracking was too fast concering the last track |
+| 403 | no registered pilot in competition mode with the transponder token `{transponder_token}` |
+| 403 | request successfull but tracking was too fast concering the last track token: `{transponder_token}` time: `{lap_time_in_ms}` last track: `{json}` |
+| 403 | pilot reached max lap in competition mode |
 | 403 | `{Exception.message}` |
 
 #### PilotRaceLap object
