@@ -21,36 +21,36 @@ Table of Contents
 | status | 200, 403, 409 |
 | content | error message |
 
-## possible responses:
+## Responses:
 
 | status | message | 
 | --- | --- |
-| 200 | `{random hash}` |
+| 200 | `PilotRaceLap` object |
 | 409 | no running race session |
 | 409 | one or more tracking params are blank: `{json}` |
 | 403 | NOT TRACKED: request successfull but lap time was less than min lap time: `{min_time}` t: `{lap_time_in_ms}` |
 | 403 | NOT TRACKED: request successfull but lap time reached max lap time max: `{max_time}` t: `lap_time_in_ms}` |
 | 403 | `{Exception.message}` |
 
-
+## Sample response
 ```json
 {
-"id": 25,
-"created_at": "2017-07-31T12:45:19.932Z",
-"created_at_timestamp": 1501505119,
-"lap_num": 1,
-"lap_time": 21000,
-"pilot_id": 2,
-"pilot": {
-"name": "Test pilot",
-"quad": "zmr",
-"team": "B"
-},
-"race_session_id": 2,
-"race_session": {
-"title": "Competition",
-"mode": "competition"
-},
-"invalidated": false
+	"id": 25,
+	"created_at": "2017-07-31T12:45:19.932Z",
+	"created_at_timestamp": 1501505119,
+	"lap_num": 1,
+	"lap_time": 21000,
+	"pilot_id": 2,
+	"pilot": {
+		"name": "Test pilot",
+		"quad": "zmr",
+		"team": "B"
+	},
+	"race_session_id": 2,
+	"race_session": {
+		"title": "Competition",
+		"mode": "competition"
+	},
+	"invalidated": false
 }
 ```
