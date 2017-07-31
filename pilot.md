@@ -1,4 +1,3 @@
-# pilot
 | info ||
 | --- | --- |
 | URL | /api/v1/pilot|
