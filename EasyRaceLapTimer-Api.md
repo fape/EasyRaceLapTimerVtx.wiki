@@ -15,6 +15,11 @@ Table of Contents
 | transponder_token | integer | 0 - 63, mandatory |
 | lap_time_in_ms | integer | mandatory |
 
+### sample request
+```
+transponder_token=63&lap_time_in_ms=21000
+```
+
 ## response
 | info ||
 | --- | --- |
