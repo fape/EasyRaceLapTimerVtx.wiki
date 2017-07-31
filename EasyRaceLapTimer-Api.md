@@ -35,22 +35,22 @@ Table of Contents
 ## Sample response
 ```json
 {
-	"id": 25,
-	"created_at": "2017-07-31T12:45:19.932Z",
-	"created_at_timestamp": 1501505119,
-	"lap_num": 1,
-	"lap_time": 21000,
-	"pilot_id": 2,
-	"pilot": {
-		"name": "Test pilot",
-		"quad": "zmr",
-		"team": "B"
-	},
-	"race_session_id": 2,
-	"race_session": {
-		"title": "Competition",
-		"mode": "competition"
-	},
-	"invalidated": false
+  "id": 26,
+  "created_at": "2017-07-31T12:49:53.890Z",
+  "created_at_timestamp": 1501505393,
+  "lap_num": 1,
+  "lap_time": 21000,
+  "pilot_id": 2,
+  "pilot": {
+    "name": "Test pilot",
+    "quad": "zmr",
+    "team": "B"
+  },
+  "race_session_id": 3,
+  "race_session": {
+    "title": "Awesome race",
+    "mode": "standard"
+  },
+  "invalidated": false
 }
 ```
