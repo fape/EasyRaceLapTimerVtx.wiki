@@ -18,7 +18,7 @@ Table of Contents
 ## response
 | info ||
 | --- | --- |
-| status | 200, 403, 409 |
+| status | <ul><li>200</li><li>403</li><li>409 </li></ul> |
 | content | error message |
 
 ### Responses:
@@ -53,7 +53,7 @@ Table of Contents
 | race_session_id | integer |
 | race_session | `RaceSession` object |
 | race_session.title | string |
-| race_session.mode | enum (string), lov: <ul><li>standard</li><li>competition </li></ul> |
+| race_session.mode | enum (string), lov: <ul><li>standard</li><li>competition</li></ul> |
 | invalidated | boolean |
 
 ### Sample response
