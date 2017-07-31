@@ -2,7 +2,6 @@
 | --- | --- |
 | URL | /api/v1/lap_track |
 | Method | POST |
-|Content-Type | application/x-www-form-urlencoded|
 
 ## request
 | name | type | info |
