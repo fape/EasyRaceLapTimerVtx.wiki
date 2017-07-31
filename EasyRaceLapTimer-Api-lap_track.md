@@ -1,7 +1,3 @@
-Table of Contents
-=================
- * [lap_track](#lap_track)
-
 # lap_track
 | info ||
 | --- | --- |
