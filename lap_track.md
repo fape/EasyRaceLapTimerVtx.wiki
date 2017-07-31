@@ -1,6 +1,6 @@
 | info ||
 | --- | --- |
-| URL | /api/v1/lap_track |
+| URL | <ul><li>/api/v1/lap_track</li><li>/api/v1/lap_track/create</li></ul> |
 | Method | POST |
 
 ## request
