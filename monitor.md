@@ -15,8 +15,8 @@ empty
 ### responses
 | field | type |
 | --- | --- |
-| session| `Session` object |
-| data| array of `Data` object | 
+| session| [`Session` object](#Session-object) |
+| data| array of [`Data` object](#Data-object) | 
 
 #### Session object
 | field | type |
@@ -24,6 +24,34 @@ empty
 | title | string |
 | maps_laps | integer | 
 | current_lap_count | integer |
+
+#### Data object
+| field | type |
+| --- | --- |
+| position | integer|
+| pilot | [`Pilot` object](#Pilot-object) |
+| lap_count | integer |
+| avg_lap_time | integer |
+| fastest_lap | [`Lap` object](#Lap-object) |
+| last_lap | [`Lap` object](#Lap-object) |
+| latest_tracked| boolean |
+
+#### Pilot object
+| field | type |
+| --- | --- |
+| id | integer |
+| name | String |
+| image | `Image` object |
+| image.url | string |
+| transponder_token | date |
+| deleted_at | string |
+| team | string |
+
+#### Lap object
+| field | type |
+| --- | --- |
+| lap_num | integer|
+| lap_time | integer|
 
 ### Sample response
 ```json
