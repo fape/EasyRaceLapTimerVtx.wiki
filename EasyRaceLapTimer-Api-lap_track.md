@@ -22,7 +22,7 @@ transponder_token=63&lap_time_in_ms=21000
 | http status codes | <ul><li>200</li><li>403</li><li>409 </li></ul> |
 | content | error message |
 
-### Responses:
+### responses:
 
 | status | message | 
 | --- | --- |
