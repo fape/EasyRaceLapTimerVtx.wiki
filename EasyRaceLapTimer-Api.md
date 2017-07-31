@@ -21,7 +21,7 @@ Table of Contents
 | status | 200, 403, 409 |
 | content | error message |
 
-## Responses:
+### Responses:
 
 | status | message | 
 | --- | --- |
@@ -32,7 +32,26 @@ Table of Contents
 | 403 | NOT TRACKED: request successfull but lap time reached max lap time max: `{max_time}` t: `lap_time_in_ms}` |
 | 403 | `{Exception.message}` |
 
-## Sample response
+#### PilotRaceLap object
+| field | type |
+| --- | --- |
+| id | integer |
+| created_at | date | 
+| created_at_timestamp | integer |
+| lap_num | integer |
+| lap_time | integer |
+| pilot_id | integer |
+| pilot | `Pilot object` |
+| pilot.name | string |
+| pilot.quad | string |
+| pilot.team | string |
+| race_session_id | integer |
+| race_session | `RaceSession` object |
+| race_session.title | string |
+| mode | enum (string), lov: standard, competition |
+| invalidated | boolean |
+
+### Sample response
 ```json
 {
   "id": 26,
