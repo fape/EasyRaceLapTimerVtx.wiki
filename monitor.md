@@ -12,7 +12,7 @@ empty
 | http status codes | 200 |
 | content | json |
 
-### responses
+### response content
 | field | type |
 | --- | --- |
 | session| [`Session` object](#session-object) |
@@ -41,11 +41,15 @@ empty
 | --- | --- |
 | id | integer |
 | name | String |
-| image | `Image` object |
-| image.url | string |
+| image | [`Image` object](#image-object) |
 | transponder_token | date |
 | deleted_at | string |
 | team | string |
+
+#### Image object
+| field | type |
+| --- | --- |
+| url | string |
 
 #### Lap object
 | field | type |
