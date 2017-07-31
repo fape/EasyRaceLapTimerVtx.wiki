@@ -1,4 +1,8 @@
-# lap_track
+Table of Contents
+=================
+ * [lap track](#lap_track)
+
+# lap track
 | info ||
 | --- | --- |
 | URL | /api/v1/lap_track |
