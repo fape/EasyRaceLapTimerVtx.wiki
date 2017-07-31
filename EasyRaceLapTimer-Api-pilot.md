@@ -23,6 +23,7 @@ Array of `Pilot` object
 | team | string |
 
 ### Sample response
+```json
 [{
     "id": 1,
     "name": "fape",
