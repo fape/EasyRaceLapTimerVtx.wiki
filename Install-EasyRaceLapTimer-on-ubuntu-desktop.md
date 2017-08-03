@@ -5,8 +5,7 @@ sudo apt-get install ruby2.3-dev libssl-dev apache2 apache2-dev libapr1-dev redi
 git clone https://github.com/polyvision/EasyRaceLapTimer.git
 cd ~/EasyRaceLapTimer/web/
 bundle
-sudo gem install rake
-RAILS_ENV=production rake db:create db:migrate db:seed assets:precompile
+RAILS_ENV=production bundle exec rake db:create db:migrate db:seed assets:precompile
 sudo cp config_files/000-default.conf /etc/apache2/sites-available/
 ```
 Edit `file /etc/apache2/sites-available/000-default.conf` change paths, user and ip
